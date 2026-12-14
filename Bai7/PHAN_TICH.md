@@ -43,7 +43,7 @@ Linear Search
 
 ### Giải pháp 2
 
-Mảng đánh dấu bằng bit (Tham khảo AI)
+Mảng đánh dấu bằng bit (Tham khảo trên mạng)
 
 ## 4. So sánh
 
